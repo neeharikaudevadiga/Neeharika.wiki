@@ -69,6 +69,26 @@ mydictionary['machine learning']
 mydictionary.get('python')
 #this serves the same purpose to access the value.
 
+Sets:
+The Collection of Unique items that are not in order is called Set. Braces {} are used to defined set and a comma is used to separate values. One will find that the items are unordered in a set data type.
+
+Duplicates are eliminated in a set and set only keeps unique values. Operations like intersection and union can be performed on two sets. 
+
+Python set will look like this:
+>>> a = {4,5,5,6,6,6}
+>>> a 
+{4, 5, 6}
+The slicing operator does not work on set because the set is not a collection of ordered items, and that is why there is no meaning to the indexing of set.
+
+Boolean Type:
+There can be only two types of value in the Boolean data type of Python, and that is True or False. 
+It can look like this:
+>>> type(True)
+<class ‘bool’>
+>>> type(False)
+<class ‘bool’>
+The true value in the Boolean context is called “truthy”, and for false value in the Boolean context, it is called “falsy”. Truthy is defined by the objects in Boolean, which is equal to True, and in the same way, Falsy is defined by the objects equal to falsy. One can also evaluate Non-Boolean objects in a Boolean context.
+
 
 
 
